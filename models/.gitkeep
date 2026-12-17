@@ -1,0 +1,2 @@
+# The trained model (cataract_model.joblib) and the training report files are
+# written into this folder by:  python train_model.py

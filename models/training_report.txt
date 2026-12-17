@@ -1,0 +1,54 @@
+======================================================================
+Cataract Detection from Eye Images - training report
+======================================================================
+Model file      : C:\Users\dell\Downloads\c2 tra\models\cataract_model.joblib
+Trained at      : 2026-12-10T00:58:05
+Images used     : 603 (train 452 / test 151)
+Features        : 20
+Skipped files   : 7
+
+Test accuracy   : 88.74%
+CV accuracy     : 89.05% (+/- 1.86%, 5 folds)
+
+Classification report (test set)
+----------------------------------------------------------------------
+              precision    recall  f1-score   support
+
+      normal      0.854     0.933     0.892        75
+    cataract      0.928     0.842     0.883        76
+
+    accuracy                          0.887       151
+   macro avg      0.891     0.888     0.887       151
+weighted avg      0.891     0.887     0.887       151
+
+Confusion matrix  [rows = actual, columns = predicted]
+----------------------------------------------------------------------
+                 pred normal   pred cataract
+actual normal             70               5
+actual cataract           12              64
+
+Feature importances (most important first)
+----------------------------------------------------------------------
+roi_brightness_ratio     0.0846
+roi_brightness_std       0.0840
+roi_entropy              0.0763
+glcm_energy              0.0739
+entropy                  0.0607
+edge_density             0.0593
+glcm_correlation         0.0587
+brightness_mean          0.0574
+glcm_contrast            0.0484
+colour_std_b             0.0440
+glcm_homogeneity         0.0426
+colour_mean_r            0.0397
+colour_std_g             0.0396
+colour_mean_g            0.0391
+colour_std_r             0.0343
+roi_brightness_mean      0.0330
+laplacian_variance       0.0320
+colour_mean_b            0.0318
+brightness_std           0.0302
+glcm_dissimilarity       0.0301
+
+Note: this is an educational prototype, not a medical diagnostic tool.
+======================================================================
